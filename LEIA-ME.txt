@@ -1,0 +1,8 @@
+QUARTZZO — COMO USAR
+1. Abra index.html no navegador.
+2. Horários, logotipo, fotos, avaliações e a faixa de demonstração: edite config.js.
+3. Para publicar: envie o conteúdo desta pasta para a hospedagem. Depois:
+   - troque og:image por URL completa (https://seudominio/assets/compartilhamento.png);
+   - remova <meta name="robots" content="noindex"> para aparecer no Google;
+   - mude demonstracao para false em config.js;
+   - a empresa deve revisar a política de privacidade e as descrições dos tratamentos.
